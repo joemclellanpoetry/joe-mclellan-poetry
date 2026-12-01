@@ -1,2 +1,66 @@
-<h1>Joe Mclellan Poetry</h1>
-<p>Poetry publishing dashboard coming soon.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joe Mclellan Poetry Dashboard</title>
+<style>
+body {
+ background:#fff5f7;
+ font-family:Georgia,serif;
+ color:#49343b;
+ padding:20px;
+ max-width:650px;
+ margin:auto;
+}
+h1 {color:#ad4668;text-align:center;}
+label {display:block;margin-top:20px;}
+input,textarea,select {
+ width:100%;
+ padding:12px;
+ margin-top:8px;
+ box-sizing:border-box;
+ border:1px solid #d8b5c1;
+ border-radius:8px;
+ font-size:16px;
+}
+button {
+ background:#ad4668;
+ color:white;
+ padding:15px;
+ border:0;
+ border-radius:8px;
+ margin-top:20px;
+ width:100%;
+ font-size:16px;
+}
+img {max-width:100%;border-radius:10px;}
+</style>
+</head>
+<body>
+<h1>🌹 Joe Mclellan Poetry</h1>
+<h2>Poetry Dashboard</h2>
+<p>Welcome to your writing space.</p>
+<label>Poem title</label>
+<input id="title">
+<label>Photograph</label>
+<input type="file" accept="image/*"
+onchange="if(this.files[0]) document.getElementById('photo').src=URL.createObjectURL(this.files[0])">
+<img id="photo" alt="">
+<label>Your poem</label>
+<textarea id="poem" rows="12"></textarea>
+<label>Category</label>
+<select>
+<option>Daily Poetry</option>
+<option>Flower Poetry</option>
+<option>Christmas Poetry</option>
+<option>Exclusive Poetry</option>
+</select>
+<label>Planned publication date and time</label>
+<input type="datetime-local">
+<button onclick="document.getElementById('preview').textContent=document.getElementById('title').value+'\n\n'+document.getElementById('poem').value">Preview poem</button>
+<p id="preview" style="white-space:pre-wrap"></p>
+<p>Draft preview only. Publishing, saving and scheduling are not yet connected.</p>
+<p>Joe xx 🌹</p>
+</body>
+</html>
