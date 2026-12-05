@@ -62,5 +62,16 @@ onchange="if(this.files[0]) document.getElementById('photo').src=URL.createObjec
 <p id="preview" style="white-space:pre-wrap"></p>
 <p>Draft preview only. Publishing, saving and scheduling are not yet connected.</p>
 <p>Joe xx 🌹</p>
+<script>
+const f=document.querySelector('input[type=file]');
+const img=document.getElementById('photo');
+f.onchange=function(){
+if(f.files[0]) {
+img.src=URL.createObjectURL(f.files[0]);
+img.style.display='block';
+img.style.maxWidth='100%';
+}
+};
+</script>
 </body>
 </html>
