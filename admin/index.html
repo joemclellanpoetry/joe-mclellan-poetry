@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+8<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -76,7 +76,7 @@ const pic=document.createElement('img');
 document.getElementById('preview').before(pic);
 pic.style.maxWidth='100%';
 pic.style.display='none';
-document.querySelector('button').addEventListner('click',function(){
+document.querySelector('button').addEventListener('click',function(){
 if(f.files[0]){
 pic.src=img.src;
 pic.style.display='block';
