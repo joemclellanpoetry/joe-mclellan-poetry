@@ -72,6 +72,17 @@ img.style.display='block';
 img.style.maxWidth='100%';
 }
 };
+const pic=document.createElement('img');
+document.getElementById('preview').before(pic);
+pic.style.maxWidth='100%';
+pic.style.display='none';
+document.querySelector('button').addEventListner('click',function(){
+if(f.files[0]){
+pic.src=img.src;
+pic.style.display='block';
+}
+});
+ 
 </script>
 </body>
 </html>
