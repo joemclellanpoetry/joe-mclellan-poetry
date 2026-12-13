@@ -4,4 +4,4 @@ export async function onRequestGet(context) {
   const result = await db.prepare(sql).all();
   return Response.json(result.results);
 }
-.
+
